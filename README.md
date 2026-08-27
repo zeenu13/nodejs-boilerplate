@@ -1,6 +1,6 @@
 # Node.js Boilerplate with Express and TypeScript
 
-A complete Node.js API boilerplate with Express and TypeScript, including user authentication (JWT, Google, Facebook), CRUD operations, file uploads, and Swagger documentation.
+A complete Node.js API boilerplate with Express and TypeScript options, including user authentication (JWT, Google, Facebook), CRUD operations, file uploads, and Swagger documentation.
 
 ## Features
 
